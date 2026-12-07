@@ -1,0 +1,8 @@
+h1{
+    Color:Skyblue;
+    font-size: large;
+}
+
+body{
+    background:linear-gradient(blue, red, yellow);
+}
